@@ -39,9 +39,9 @@ P_ensemble = alpha * P_SBERT + (1 - alpha) * P_TFIDF,   alpha = 0.7
 ├── test_ensemble.py          # Alpha sweep for the fusion weight (paper Fig. 3 middle)
 ├── requirements.txt
 ├── dataset/                  # Extracted WildChat prompt sets (see dataset/README.md)
-│   ├── wildchat_500x20.csv
-│   ├── wildchat_1000x20.csv
-│   └── wildchat_1500x20.csv  # 1,034 valid users; used for the main results
+│   
+│   
+│   └── wildchat_1034x20.csv  # 1,034 valid users; used for the main results
 └── legacy/                   # Older single-purpose drivers, superseded by run_all_experiments.py
     ├── test.py
     └── collect_results.py
@@ -135,12 +135,7 @@ redistributing the extracted CSVs.
 ## Citation
 
 ```bibtex
-@inproceedings{patel2025promptprint,
-  title     = {PromptPrint: Behavioral Biometrics Through Natural Language Prompting in LLMs},
-  author    = {Patel, Shaiv and Narayan, Kartik and Patel, Vishal M.},
-  year      = {2025},
-  note      = {Update venue and year before release}
-}
+
 ```
 
 ## License
