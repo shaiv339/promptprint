@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "PromptPrint: Behavioral Biometrics Through Natural Language Prompting in LLMs"
+authors:
+  - family-names: Patel
+    given-names: Shaiv
+  - family-names: Narayan
+    given-names: Kartik
+  - family-names: Patel
+    given-names: Vishal M.
+year: 2025
+# Update the venue, DOI, and URL before public release.
+preferred-citation:
+  type: conference-paper
+  title: "PromptPrint: Behavioral Biometrics Through Natural Language Prompting in LLMs"
+  authors:
+    - family-names: Patel
+      given-names: Shaiv
+    - family-names: Narayan
+      given-names: Kartik
+    - family-names: Patel
+      given-names: Vishal M.
+  year: 2025
